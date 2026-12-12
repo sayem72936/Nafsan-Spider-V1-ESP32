@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """NAFSAN SPIDER V1 (ESP32 edition) - 3D animation video (assembly, walking, actions, auto avoid).
 
-The legs are driven by a line-by-line Python copy of the robot program (MakeCode/robot.ts - same
+The legs are driven by a line-by-line Python copy of the robot program (the ESP32 sketch in Firmware/ - same
 gaits, same key frames, same 50 Hz tick), so the video shows what the real robot does. The body moves on the
 ground by keeping the feet that touch the floor where they are (no foot sliding).
 

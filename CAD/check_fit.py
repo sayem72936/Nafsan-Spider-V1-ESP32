@@ -24,7 +24,7 @@ import spider_generator as g          # noqa: E402
 import lego                           # noqa: E402
 
 TOL = 0.5          # mm3 of overlap that counts as "touching"
-HIP_RANGE = (-40.0, 40.0)             # must match HIP_MIN / HIP_MAX in MakeCode/robot.ts
+HIP_RANGE = (-40.0, 40.0)             # must match HIP_MIN / HIP_MAX in the ESP32 sketch
 KNEE_RANGE = (-40.0, 35.0)            # must match KNEE_MIN / KNEE_MAX
 RESULTS = []
 
