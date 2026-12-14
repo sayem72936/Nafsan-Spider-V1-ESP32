@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Shared 3D model of the electronics used by every NAFSAN ESP32 robot: the "ESP32 deck".
 
-    printed DECK PLATE (58 x 63 mm, the same 4 M3 holes as the micro:bit "micro:Driver", so it
+    printed DECK PLATE (58 x 63 mm, the same 4 M3 holes as the micro:bit electronics carrier, so it
     goes on the very same pads / pillars in every robot) carrying
       - an ESP32 NodeMCU-32S (USB-C, 38 pins) lying PINS UP in a cradle: Dupont wires plug straight
         onto its pins from above; USB-C at the -y end of the deck
@@ -25,10 +25,10 @@ import math
 import numpy as np
 from manifold3d import Manifold
 
-BOARD_W, BOARD_D = 58.0, 63.0                      # deck plate outline (x, y) = micro:Driver outline
+BOARD_W, BOARD_D = 58.0, 63.0                      # deck plate outline (x, y) = micro:bit carrier outline
 PCB_T = 3.0                                        # deck plate thickness (the old name is kept: other code uses it)
 DECK_T = PCB_T
-HOLES = [(sx * 25.2, sy * 27.9) for sx in (-1, 1) for sy in (-1, 1)]   # M3 holes (= micro:Driver)
+HOLES = [(sx * 25.2, sy * 27.9) for sx in (-1, 1) for sy in (-1, 1)]   # M3 holes (= micro:bit carrier)
 
 # ---- ESP32 NodeMCU-32S, USB-C version (pins up) ----
 ESP_W, ESP_L, ESP_PCB = 25.6, 51.5, 1.6            # PCB (x, y), thickness

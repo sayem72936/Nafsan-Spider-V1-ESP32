@@ -6,7 +6,7 @@
 //  Servos   : PCA9685 16-channel servo board (I2C 0x40, SDA = GPIO21, SCL = GPIO22)
 //               S1..S8  = PCA9685 outputs 0..7            (50 Hz, pulse in microseconds)
 //               M1..M4  = PCA9685 outputs (8,9) (10,11) (12,13) (14,15) -> DRV8833 IN1/IN2 ...
-//             This is exactly how the micro:bit "micro:Driver" works, so the programs and every
+//             The micro:bit robots use the same PCA9685 channels, so the programs and every
 //             servo angle tested in the CAD fit checks mean the same thing on all three brains.
 //  Phone    : 1) Bluetooth Classic serial (Android: the App Inventor app in PhoneApp/)
 //             2) Wi-Fi: the robot is its own hotspot "NAFSAN-<ROBOT>-xxxx" (password nafsan123).

@@ -9,7 +9,7 @@ A four-legged spider that walks, turns, crab-walks, waves, dances and avoids obs
 
 This is the third brain for the same spider, next to the Arduino and BBC micro:bit editions. Legs, hips and servos are unchanged. What's different in the ESP32 edition:
 
-- **The ESP32 deck.** A small printed plate carries the ESP32 (lying pins-up in a cradle, so Dupont wires plug straight onto it) and the PCA9685, which drives all 8 servos. It sits on the same 4 pads as the micro:bit's micro:Driver, 3 mm further forward.
+- **The ESP32 deck.** A small printed plate carries the ESP32 (lying pins-up in a cradle, so Dupont wires plug straight onto it) and the PCA9685, which drives all 8 servos. It sits on the same 4 pads as the micro:bit's electronics carrier, 3 mm further forward.
 - **Bluetooth and Wi-Fi are built into the ESP32.** There is no module to wire. New programs can also be uploaded **over Wi-Fi**.
 - **A passive buzzer** is the voice.
 - **The shell's roof slot and rear window are gone.** A **USB-C hole** in the rear of the shell lines up with the ESP32's socket, so you can reprogram it without opening the robot.
